@@ -1,7 +1,7 @@
 
 
 This part of the repository contains the Python codes for three phases of analysis from the manuscript:  
-**"Anti-HCV and anti-melanoma antigen TCR CDR3s have 7-mer amino acid motifs in common: The common motifs associate with better melanoma outcomes."**
+**"Anti-HCV and melanoma antigen TCR CDR3s have 7-mer amino acid motifs in common: The common motifs associate with better melanoma outcomes"**
 
 
 ## Requirements
